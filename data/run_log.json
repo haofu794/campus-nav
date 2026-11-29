@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-28",
-  "total": 53159,
+  "date": "2026-11-29",
+  "total": 52805,
   "sources": 297,
   "failed_sources": [
     "hotjob:wt-TCL"
   ],
-  "kept_stale": 846,
-  "new_today": 227,
+  "kept_stale": 611,
+  "new_today": 73,
   "by_platform": {
-    "campus_radar": 12830,
-    "beisen": 19166,
-    "guopin": 15567,
-    "feishu": 1327,
-    "pingan": 1196,
-    "hotjob": 3073
+    "campus_radar": 12783,
+    "beisen": 19112,
+    "guopin": 15467,
+    "feishu": 1319,
+    "pingan": 1190,
+    "hotjob": 2934
   },
   "coverage": {
     "已抓取": 313,
