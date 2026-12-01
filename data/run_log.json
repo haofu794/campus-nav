@@ -1,25 +1,23 @@
 {
-  "date": "2026-11-30",
-  "total": 52676,
+  "date": "2026-12-01",
+  "total": 53175,
   "sources": 297,
-  "failed_sources": [
-    "hotjob:wt-TCL"
-  ],
-  "kept_stale": 951,
-  "new_today": 224,
+  "failed_sources": [],
+  "kept_stale": 2237,
+  "new_today": 647,
   "by_platform": {
-    "campus_radar": 12719,
-    "beisen": 19108,
-    "guopin": 15454,
-    "feishu": 1310,
-    "pingan": 1189,
-    "hotjob": 2896
+    "campus_radar": 12726,
+    "beisen": 19224,
+    "guopin": 15720,
+    "feishu": 1322,
+    "pingan": 1209,
+    "hotjob": 2974
   },
   "coverage": {
-    "已抓取": 313,
-    "仅入口（自建网站）": 479,
-    "仅入口（网站暂时连不上）": 48,
-    "仅入口（Moka 加密）": 101,
+    "已抓取": 314,
+    "仅入口（自建网站）": 486,
+    "仅入口（Moka 加密）": 98,
+    "仅入口（网站暂时连不上）": 43,
     "仅投递说明（公众号/邮箱）": 81
   }
 }
