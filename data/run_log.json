@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-03",
-  "total": 51933,
+  "date": "2026-12-04",
+  "total": 51118,
   "sources": 297,
   "failed_sources": [
     "feishu:jobs.autoflight.com"
   ],
-  "kept_stale": 1881,
-  "new_today": 326,
+  "kept_stale": 1321,
+  "new_today": 297,
   "by_platform": {
-    "campus_radar": 12878,
-    "beisen": 19197,
-    "guopin": 14600,
-    "feishu": 1315,
-    "pingan": 1216,
-    "hotjob": 2727
+    "campus_radar": 12484,
+    "beisen": 19007,
+    "guopin": 14356,
+    "feishu": 1299,
+    "pingan": 1219,
+    "hotjob": 2753
   },
   "coverage": {
     "已抓取": 314,
