@@ -1,25 +1,23 @@
 {
-  "date": "2026-12-07",
-  "total": 50110,
-  "sources": 297,
-  "failed_sources": [
-    "feishu:jobs.autoflight.com"
-  ],
-  "kept_stale": 660,
-  "new_today": 163,
+  "date": "2026-12-08",
+  "total": 50275,
+  "sources": 296,
+  "failed_sources": [],
+  "kept_stale": 1032,
+  "new_today": 305,
   "by_platform": {
     "campus_radar": 12285,
-    "beisen": 18836,
-    "guopin": 13723,
-    "feishu": 1302,
-    "pingan": 1220,
-    "hotjob": 2744
+    "beisen": 18859,
+    "guopin": 13856,
+    "feishu": 1309,
+    "pingan": 1225,
+    "hotjob": 2741
   },
   "coverage": {
-    "已抓取": 314,
-    "仅入口（自建网站）": 486,
-    "仅入口（Moka 加密）": 98,
-    "仅入口（网站暂时连不上）": 43,
-    "仅投递说明（公众号/邮箱）": 81
+    "已抓取": 313,
+    "仅入口（自建网站）": 489,
+    "仅入口（Moka 加密）": 94,
+    "仅投递说明（公众号/邮箱）": 81,
+    "仅入口（网站暂时连不上）": 45
   }
 }
