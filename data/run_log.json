@@ -1,17 +1,19 @@
 {
-  "date": "2026-12-09",
-  "total": 50302,
+  "date": "2026-12-10",
+  "total": 50097,
   "sources": 296,
-  "failed_sources": [],
-  "kept_stale": 1575,
-  "new_today": 367,
+  "failed_sources": [
+    "feishu:jobs.manifoldai.cn"
+  ],
+  "kept_stale": 1453,
+  "new_today": 312,
   "by_platform": {
-    "campus_radar": 12379,
-    "beisen": 18836,
-    "guopin": 13846,
-    "feishu": 1291,
-    "pingan": 1228,
-    "hotjob": 2722
+    "campus_radar": 12365,
+    "beisen": 18864,
+    "guopin": 13712,
+    "feishu": 1286,
+    "pingan": 1227,
+    "hotjob": 2643
   },
   "coverage": {
     "已抓取": 313,
