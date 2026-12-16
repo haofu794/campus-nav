@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-15",
-  "total": 48960,
+  "date": "2026-12-16",
+  "total": 48920,
   "sources": 296,
   "failed_sources": [],
-  "kept_stale": 950,
-  "new_today": 244,
+  "kept_stale": 957,
+  "new_today": 267,
   "by_platform": {
-    "campus_radar": 12138,
-    "beisen": 18671,
-    "guopin": 12923,
-    "feishu": 1290,
-    "pingan": 1242,
+    "campus_radar": 12215,
+    "beisen": 18635,
+    "guopin": 12842,
+    "feishu": 1288,
+    "pingan": 1244,
     "hotjob": 2696
   },
   "coverage": {
