@@ -1,17 +1,19 @@
 {
-  "date": "2026-12-17",
-  "total": 48466,
+  "date": "2026-12-18",
+  "total": 48303,
   "sources": 296,
-  "failed_sources": [],
-  "kept_stale": 943,
-  "new_today": 76,
+  "failed_sources": [
+    "feishu:careers.iqiyi.com"
+  ],
+  "kept_stale": 840,
+  "new_today": 129,
   "by_platform": {
-    "campus_radar": 12180,
-    "beisen": 18563,
-    "guopin": 12536,
-    "feishu": 1254,
-    "pingan": 1245,
-    "hotjob": 2688
+    "campus_radar": 12060,
+    "beisen": 18541,
+    "guopin": 12537,
+    "feishu": 1218,
+    "pingan": 1243,
+    "hotjob": 2704
   },
   "coverage": {
     "已抓取": 313,
