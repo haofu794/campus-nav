@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-27",
-  "total": 47466,
+  "date": "2026-12-28",
+  "total": 47333,
   "sources": 296,
   "failed_sources": [],
-  "kept_stale": 564,
-  "new_today": 56,
+  "kept_stale": 432,
+  "new_today": 46,
   "by_platform": {
-    "campus_radar": 11892,
-    "beisen": 18248,
-    "guopin": 12202,
-    "feishu": 1147,
-    "pingan": 1249,
-    "hotjob": 2728
+    "campus_radar": 11821,
+    "beisen": 18218,
+    "guopin": 12172,
+    "feishu": 1148,
+    "pingan": 1250,
+    "hotjob": 2724
   },
   "coverage": {
     "已抓取": 313,
